@@ -1,0 +1,3 @@
+display_name: First Principles Analysis
+short_description: Break down assumptions and rebuild decisions from fundamentals.
+default_prompt: Analyze this from first principles. Separate facts from assumptions, identify copied patterns, rebuild from fundamentals, compare against the conventional answer, and recommend the smallest useful next action.
